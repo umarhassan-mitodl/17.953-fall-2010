@@ -1,0 +1,64 @@
+{
+  "term": "Fall",
+  "year": "2010",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Social Science",
+      "Economics",
+      "Public Economics"
+    ],
+    [
+      "Social Science",
+      "Public Administration",
+      "Security Studies"
+    ],
+    [
+      "Social Science",
+      "Public Administration",
+      "Military Studies"
+    ],
+    [
+      "Social Science",
+      "Economics",
+      "Political Economy"
+    ],
+    [
+      "Social Science",
+      "Public Administration",
+      "Public Policy"
+    ]
+  ],
+  "legacy_uid": "eea57473-2f55-f632-7816-ccfb4bdf65c0",
+  "instructors": {
+    "content": [
+      "d6e6a4ab-872c-6a49-ad75-673701d97f94"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "58687ec1-16e7-332e-b098-ba7825a1a3fa",
+    "website": "17-953-u-s-budgets-for-national-security-fall-2010"
+  },
+  "course_title": "U.S. Budgets for National Security",
+  "course_description": "This course is for students who want to know how the dollars we spend on national security relate to military forces, systems, and policy choices, and who wish to develop a personal tool kit for framing and assessing defense policy alternatives.\n",
+  "department_numbers": [
+    "17"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "17.953",
+  "course_image_thumbnail": {
+    "content": "3c6c2b9e-6ca3-7e61-fe47-4bb9141a2acc",
+    "website": "17-953-u-s-budgets-for-national-security-fall-2010"
+  },
+  "learning_resource_types": [
+    "Written Assignments",
+    "Presentation Assignments"
+  ],
+  "site_uid": "272284c5-f6e0-4a29-acba-90dafa455444",
+  "site_short_id": "17.953-fall-2010",
+  "site_url_path": "courses/17-953-u-s-budgets-for-national-security-fall-2010",
+  "title": "Course Metadata"
+}
